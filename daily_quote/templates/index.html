@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日一句</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+            text-align: center;
+        }
+        .quote-container {
+            max-width: 600px;
+        }
+        .quote-text {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .quote-author {
+            font-size: 1.2em;
+            font-style: italic;
+            color: #555;
+        }
+        .btn {
+            margin-top: 30px;
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="quote-container">
+        <div class="quote-text">"{{ quote.text }}"</div>
+        <div class="quote-author">- {{ quote.author }}</div>
+        <button class="btn" onclick="location.reload()">换一句</button>
+    </div>
+</body>
+</html>
